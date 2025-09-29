@@ -1,0 +1,8 @@
+# Dependencies
+node_modules
+
+# Logs and temporary files
+npm-debug.log
+.DS_Store
+
+# Build artifacts
